@@ -1,6 +1,6 @@
 # Cisco Network Configuration Compliance Auditor
 
-**Version 1.4.0** | Offline Python desktop GUI for Cisco IOS and IOS XE routers and switches.
+**Version 1.1** | Offline Python desktop GUI for Cisco IOS and IOS XE routers and switches.
 
 Assess selected configuration controls using NSA guidance, Cisco hardening guidance, and built-in hardening baseline domains. No external Python packages, credentials, device connections or network calls are required for an audit.
 
@@ -93,7 +93,3 @@ Users are responsible for independently validating findings and remediation reco
 ## License
 
 MIT for this project's original code; external references remain subject to their own terms. Confirm that you have the rights to license any third-party contributions before publishing.
-
-## Roadmap
-
-Full parser, named per-site policy profiles, formal applicability and exception workflows, additional IOS XE operational-state evidence and CI.
