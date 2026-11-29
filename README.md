@@ -42,9 +42,9 @@ Definitions are saved to `~/.cisco-compliance-auditor/custom-controls.json` (und
 
 ## References
 
-- [NSA Network Infrastructure Security Guide](https://media.defense.gov/2022/Jun/15/2003018261/-1/-1/0/CTR_NSA_NETWORK_INFRASTRUCTURE_SECURITY_GUIDE_20220615.PDF), U/OO/118623-22, October 2023 v1.2 (the historical filename contains 20220615). Rule references use verified section headings. Alternate [official PDF URL](https://media.defense.gov/2022/Jun/15/2003018261/0/0/0/CTR_NSA_NETWORK_INFRASTRUCTURE_SECURITY_GUIDE_20220615.PDF).
+- [NSA Network Infrastructure Security Guide](https://media.defense.gov/2022/Jun/15/2003018261/-1/-1/0/CTR_NSA_NETWORK_INFRASTRUCTURE_SECURITY_GUIDE_20220615.PDF), U/OO/118623-22, October 2023 v1.2
 
-- [Cisco Harden IOS Devices](https://www.cisco.com/c/en/us/support/docs/ip/access-lists/13608-21.html), document 13608, updated September 12, 2024; broad topic headings reviewed November 28, 2026.
+- [Cisco Harden IOS Devices](https://www.cisco.com/c/en/us/support/docs/ip/access-lists/13608-21.html), document 13608, updated September 12, 2024;\
 - [Cisco IOS XE Software Hardening Guide](https://sec.cloudapps.cisco.com/security/center/resources/IOS_XE_hardening), companion vendor reference.
 - [CIS Cisco benchmarks](https://www.cisecurity.org/benchmark/cisco) — optional general reading only. No CIS-specific audit profile, section mappings, benchmark text or PDFs are included.
 - [NIST SP 800-82 Rev. 3](https://csrc.nist.gov/pubs/sp/800/82/r3/final) and [NIST SP 800-53 Rev. 5](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final); IEC 62443 is referenced at the segmentation topic level only. Framework family labels are informal, not assessed controls.
