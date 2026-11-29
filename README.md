@@ -39,8 +39,6 @@ Definitions are saved to `~/.cisco-compliance-auditor/custom-controls.json` (und
 - [Cisco IOS XE Software Hardening Guide](https://sec.cloudapps.cisco.com/security/center/resources/IOS_XE_hardening), companion vendor reference.
 - [CIS Cisco benchmarks](https://www.cisecurity.org/benchmark/cisco) — optional general reading only. No CIS-specific audit profile, section mappings, benchmark text or PDFs are included.
 - [NIST SP 800-82 Rev. 3](https://csrc.nist.gov/pubs/sp/800/82/r3/final) and [NIST SP 800-53 Rev. 5](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final); IEC 62443 is referenced at the segmentation topic level only. Framework family labels are informal, not assessed controls.
-  
-## Interpretation and safety
 
 - **Pass:** narrow selected configuration predicate matched; not proof of control effectiveness.
 - **Fail:** explicit conflicting or insecure configuration detected.
