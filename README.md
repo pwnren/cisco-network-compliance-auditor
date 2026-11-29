@@ -47,9 +47,7 @@ Definitions are saved to `~/.cisco-compliance-auditor/custom-controls.json` (und
 
 The severity-weighted **Baseline Security Score** is calculated only from Pass and Fail (Critical 5, High 4, Medium 3, Low 1, Informational 0); Review, N/A, and controls flagged unscored are excluded. Low findings have deliberately small weight to avoid obscuring more serious exposure. Scores from v1.3 and earlier are not comparable with v1.4. Always report the assessed count and selected scope alongside the score. Scores from different rule selections are not directly comparable.
 
-See the disclaimer below; no formal benchmark certification is claimed. Manual reviews are not scored; no changes are made automatically. Validate proposed changes, preserve console access and follow maintenance/change-control procedures, particularly for OT devices.
-
-Reports omit raw commands and credential values; filenames, device labels and line numbers remain and may reveal hostnames. Custom policy names and remediation are exported; never include secrets in those fields. Keep configurations and reports private and use synthetic examples on GitHub. The application does not store imported or pasted configuration contents persistently. The current snapshot remains in application memory for re-auditing until replaced or the app is closed; the OS may retain clipboard contents independently. C
+Reports omit raw commands and credential values; filenames, device labels and line numbers remain and may reveal hostnames. Custom policy names and remediation are exported; never include secrets in those fields. Keep configurations and reports private and use synthetic examples on GitHub. The application does not store imported or pasted configuration contents persistently. The current snapshot remains in application memory for reauditing until replaced or the app is closed; the OS may retain clipboard contents independently. 
 
 ## Tests
 
