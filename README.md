@@ -1,13 +1,13 @@
 # Cisco Network Configuration Compliance Auditor
 
 ### Main Dashboard
-![Main Dashboard](screenshots/main.png)
+![Main Dashboard](screenshots/main.PNG)
 
 ### Configuration Audit Results
-![Audit Results](screenshots/test.png)
+![Audit Results](screenshots/test.PNG)
 
 ### Custom Audit Controls
-![Custom Audit Controls](screenshots/custom.png)
+![Custom Audit Controls](screenshots/custom.PNG)
 
 **Version 1.1** | Offline Python desktop GUI for Cisco IOS and IOS XE routers and switches.
 
