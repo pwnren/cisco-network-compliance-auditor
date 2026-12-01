@@ -9,7 +9,7 @@
 ### Custom Audit Controls
 ![Custom Audit Controls](screenshots/custom.PNG)
 
-**Version 1.1** | Offline Python desktop GUI for Cisco IOS and IOS XE routers and switches.
+Offline Python desktop GUI for Cisco IOS and IOS XE routers and switches.
 
 Assess selected configuration controls using NSA guidance, Cisco hardening guidance, and built in hardening baseline domains. No external Python packages, credentials, device connections or network calls are required for an audit.
 
